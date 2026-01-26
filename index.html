@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NNPTUDM - Ngày 1 (UI)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background:#f7f7f8; color:#111; }
+    header { padding: 16px 20px; background: white; border-bottom: 1px solid #e6e6e6; position: sticky; top: 0; z-index: 10; }
+    h1 { margin: 0 0 6px; font-size: 20px; }
+    .sub { margin: 0; color: #555; font-size: 13px; }
+
+    .wrap { padding: 16px 20px; max-width: 1200px; margin: 0 auto; }
+    .grid { display: grid; gap: 16px; grid-template-columns: 1fr 1fr; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+
+    .card { background: white; border: 1px solid #e6e6e6; border-radius: 12px; padding: 14px; }
+    .card h2 { margin: 0 0 10px; font-size: 16px; }
+    .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    button {
+      border: 1px solid #ddd; background: #111; color: #fff;
+      padding: 8px 10px; border-radius: 10px; cursor: pointer; font-size: 13px;
+    }
+    button.secondary { background: white; color:#111; }
+    button:active { transform: translateY(1px); }
+
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 10px; }
+    th, td { padding: 10px; border-bottom: 1px solid #eee; text-align: left; font-size: 13px; vertical-align: top; }
+    th { background: #fafafa; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; border: 1px solid #ddd; font-size: 12px; }
+    .ok { background: #ecfdf3; border-color:#b7f0c7; }
+    .no { background: #fff1f2; border-color:#fecdd3; }
+
+    details { border: 1px solid #eee; border-radius: 10px; padding: 10px 12px; background: #fcfcfd; }
+    summary { cursor: pointer; font-weight: 600; }
+    pre { margin: 10px 0 0; background: #0b1020; color: #e6edf3; padding: 10px; border-radius: 10px; overflow:auto; font-size: 12px; }
+    .hint { color:#666; font-size: 12px; margin: 8px 0 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NNPTUDM - Bài tập ngày 1</h1>
+    <p class="sub"> F12 </p>
+    <div class="toolbar">
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="grid">
+      <section class="card">
+        <h2>Danh sách sản phẩm</h2>
+        <div id="productTable"></div>
+        <p class="hint">Dữ liệu mẫu ≥ 6 sản phẩm, ≥ 2 danh mục.</p>
+      </section>
+
+      <section class="card">
+        <h2>Kết quả 10 câu</h2>
+        <div id="results"></div>
+        <p class="hint">Mỗi câu được nhóm riêng để thầy dễ chấm.</p>
+      </section>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
